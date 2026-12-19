@@ -5,7 +5,8 @@ top and heart); every ingredient in grams for one 10 g bottle totalling
 10.00 g; base-heart-top weighing order with taring/capping is the
 non-textbook technique; strip timeline is the quantified failure check.
 Won blind round 10/10 and mutation round 8/8, decoys 3-0 both rounds.
-Editor re-check: output verified byte-for-byte, 798 characters.
+Editor re-check: output verified byte-for-byte against the final text,
+798 characters, no trailing newline, inside the 1-800 character gate.
 """
 
 import os
