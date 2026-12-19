@@ -15,3 +15,5 @@ Heart: lavender oil 0.35 g, orange blossom 0.45 g, jasmine absolute 0.30 g.
 Base: white musk 0.55 g, vanilla absolute 0.35 g, cedarwood 0.25 g, ambroxan (synthetic ambergris) 0.15 g.
 Carrier: perfumer's alcohol 6.32 g. Total 10.00 g.
 Bottle on a 0.01 g scale; add base, heart, top, taring and capping between each so mandarin doesn't flash off. Shake 20 seconds. Macerate 14 days dark, shake daily week one. Strip check: vanilla-musk still there at 4 hours; gone by 1 hour means weak alcohol — remake, don't top up. Patch-test inside the elbow 24 hours first.
+
+Editor revision: README editor re-check note added after byte-for-byte verification of entry.txt (798 characters); entry text unchanged.
